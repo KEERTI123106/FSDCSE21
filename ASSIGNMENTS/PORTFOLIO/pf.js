@@ -11,7 +11,7 @@ pf.get('/',(req,res)=>{
          }else{
             res.send(val);
          }
-   });  
+   });
 });
 
 pf.get('/contact',(req,res)=>{
