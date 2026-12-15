@@ -11,6 +11,6 @@
     "start": "node pro1.js"
   },
   "dependencies": {
-    "express": "^5.2.1"
+    "express": "^5.3.0"
   }
 }
